@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <title>Registro</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <div class="container">
+    <h1>Registro de Usuario</h1>
+    <form id="registroForm">
+      <input type="text" id="nombre" placeholder="Nombre completo" required>
+      <input type="text" id="ciudad" placeholder="Ciudad" required>
+      <input type="text" id="direccion" placeholder="Dirección" required>
+      <input type="email" id="email" placeholder="Correo electrónico" required>
+      <input type="password" id="password" placeholder="Contraseña" required>
+      <div class="botones">
+        <button type="submit" class="btn registrar">Registrar</button>
+        <a href="index.html" class="btn volver">Volver al Login</a>
+      </div>
+    </form>
+    <p id="mensaje"></p>
+  </div>
+  <script type="module" src="registro.js"></script>
+</body>
+
+</html>

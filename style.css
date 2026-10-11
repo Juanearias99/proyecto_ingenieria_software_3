@@ -1,0 +1,61 @@
+body {
+  font-family: 'Segoe UI', Arial, sans-serif;
+  background: linear-gradient(135deg, #f0f4f8, #d9e4ec);
+  margin: 0;
+  padding: 0;
+}
+
+.container {
+  width: 400px;
+  margin: 60px auto;
+  background: white;
+  padding: 25px;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  text-align: center;
+}
+
+h1 {
+  margin-bottom: 20px;
+  color: #4a90e2;
+}
+
+input, select, textarea {
+  width: 90%;
+  padding: 10px;
+  margin: 10px 0;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+.botones {
+  display: flex;
+  justify-content: space-between;
+}
+
+.btn {
+  flex: 1;
+  margin: 5px;
+  padding: 10px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  text-decoration: none;
+  text-align: center;
+}
+
+.ingresar { background-color: #4a90e2; color: white; }
+.registrar { background-color: #50c878; color: white; }
+.volver { background-color: #f39c12; color: white; }
+
+nav { display: flex; justify-content: center; flex-wrap: wrap; gap: 12px; margin-bottom: 15px; }
+nav a { color: #4a90e2; text-decoration: none; font-size: 14px; }
+h2 { color: #333; font-size: 18px; }
+.eliminar { background-color: #e74c3c; color: white; }
+.reporte { text-align: left; border: 1px solid #dde4ea; border-radius: 8px; padding: 10px 14px; margin: 10px 0; }
+.reporte h3 { margin: 0 0 4px; color: #4a90e2; font-size: 16px; }
+.reporte img { max-width: 100%; border-radius: 6px; margin-top: 6px; }
+.meta { color: #777; font-size: 12px; margin: 2px 0 6px; }
+.estado { display: inline-block; padding: 2px 8px; border-radius: 10px; font-size: 12px; color: white; background: #f39c12; }
+.estado.aprobado { background: #50c878; }
+.estado.rechazado { background: #e74c3c; }

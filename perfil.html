@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Perfil</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Perfil del Usuario 👤</h1>
+
+    <form id="perfilForm">
+      <label for="nombre">Nombre completo:</label>
+      <input type="text" id="nombre" placeholder="Tu nombre">
+
+      <label for="ciudad">Ciudad:</label>
+      <input type="text" id="ciudad" placeholder="Tu ciudad">
+
+      <label for="direccion">Dirección:</label>
+      <input type="text" id="direccion" placeholder="Tu dirección">
+
+      <label for="correo">Correo electrónico:</label>
+      <input type="email" id="correo" placeholder="Tu correo" readonly>
+
+      <label for="nuevaPassword">Nueva contraseña (opcional):</label>
+      <input type="password" id="nuevaPassword" placeholder="Dejar vacío para no cambiarla">
+
+      <button type="submit" class="btn">Guardar cambios</button>
+      <button type="button" class="btn eliminar">Eliminar cuenta</button>
+    </form>
+
+    <p id="mensajePerfil"></p>
+
+    <!-- Botón de regresar -->
+    <button type="button" id="btnVolver" class="btn volver" onclick="window.location.href='home_cliente.html'">
+      ⬅️ Regresar
+    </button>
+  </div>
+
+  <script type="module" src="perfil.js"></script>
+</body>
+</html>

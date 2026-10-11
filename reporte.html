@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Crear Reporte</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Nuevo Reporte</h1>
+    <form id="reporteForm">
+      <input type="text" id="titulo" placeholder="Título" required>
+      <select id="categoria" required>
+        <option value="">Selecciona categoría</option>
+        <option>Seguridad</option>
+        <option>Emergencias médicas</option>
+        <option>Infraestructura</option>
+        <option>Mascotas</option>
+        <option>Comunidad</option>
+      </select>
+      <textarea id="descripcion" placeholder="Descripción" required></textarea>
+      <input type="text" id="ubicacion" placeholder="Ubicación (lat,long)" required>
+      <input type="file" id="imagen" accept="image/*" required>
+      <button type="submit" class="btn">Publicar</button>
+      <button type="button" class="btn volver" onclick="window.location.href='home_cliente.html'">
+  ⬅️ Regresar
+</button>
+    </form>
+    <p id="mensajeReporte"></p>
+  </div>
+  <script type="module" src="reporte.js"></script>
+</body>
+</html>

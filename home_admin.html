@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Home Admin</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Panel Administrador 🛠️</h1>
+
+    <nav>
+      <a href="moderador.html">Gestionar Reportes</a>
+      <a href="notificaciones.html" id="enlaceNotificaciones">Notificaciones</a>
+      <a href="perfil.html">Perfil</a>
+      <a href="index.html">Cerrar sesión</a>
+    </nav>
+
+    <h2>Reportes pendientes de verificación</h2>
+    <p id="mensajeModerador"></p>
+    <div id="reportesPendientes">
+      <!-- Aquí se cargarán los reportes desde moderador.js -->
+    </div>
+
+    <!-- Botón de regresar -->
+    <button type="button" class="btn volver" onclick="window.location.href='index.html'">
+      ⬅️ Regresar
+    </button>
+  </div>
+
+  <script type="module" src="moderador.js"></script>
+</body>
+</html>
